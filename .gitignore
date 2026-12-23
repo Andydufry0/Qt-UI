@@ -1,0 +1,32 @@
+# 构建产物
+build/
+debug/
+release/
+*.pro.user
+*.pro.user.*
+Makefile
+Makefile.*
+*.o
+*.obj
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# 运行时生成
+config.ini
+logs/
+
+# 编辑器 / 系统
+.vs/
+.vscode/
+.idea/
+*.autosave
+Thumbs.db
+desktop.ini
